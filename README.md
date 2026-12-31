@@ -10,9 +10,13 @@ To change it, edit the files in `src/` and run `python3 src/build.py`, which wri
 - `scene.js`: the landscape
 - `app.js`: controls, saved state, volume scale, timers
 
+## License
+
+The code is under the [MIT License](LICENSE). The recordings and font are not: they keep their own licenses, listed below. `index.html` contains copies of them, so the same applies there.
+
 ## Credits
 
-Recordings come from the [Blanket](https://github.com/rafaelmardojai/blanket) project, which lists these licences. They were trimmed, filtered and re-encoded.
+Recordings come from the [Blanket](https://github.com/rafaelmardojai/blanket) project, which lists these licenses. They were trimmed, filtered and re-encoded.
 
 - Beach: [Luftrum](https://freesound.org/people/Luftrum/sounds/48412/), CC BY. Keep this credit if you share the page.
 - Birds: [kvgarlic](https://freesound.org/people/kvgarlic/sounds/156826/), CC0
